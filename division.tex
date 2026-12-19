@@ -1,0 +1,47 @@
+\clearpage
+\section{The support of a scalar quotient}\label{divsec}
+
+\begin{lem}\label{divide}
+Let $Q$ be a real elliptic polynomial of degree $m\ge1$, meaning that
+its leading form has no nonzero real zero. Let $f=e^{\ii p\cdot x}\1_D$,
+$p$ real. Suppose $N,Q$ are coprime over $\C$, and
+$N\widehat f=Q\widehat W$ for some compactly supported $L^2$ function
+$W$. Then $\widehat f/Q$ extends to an entire function and is the
+transform of $v\in H^m$ zero a.e.\ off $D$. In particular
+$Q(p)\ne0$ and $\nabla Q(p)=0$.
+\end{lem}
+
+\begin{proof}
+All Fourier identities hold for complex arguments by analyticity.
+Write $\xi=(z,\xi')$ and regard $Q$ as a polynomial in $z$ with
+constant nonzero leading coefficient. For generic complex $\xi'$,
+$N,Q$ have no common root in $z$ by coprimality (clear denominators
+in a B\'ezout identity over $\C(\xi')$). Thus all zeros of $Q$ on the
+line, with multiplicities, are canceled by $\widehat f$. At an exceptional
+line take a small circle in the $z$-plane avoiding zeros of $Q$ on its
+circumference, which persists for nearby $\xi'$. The interior Cauchy
+integral of the quotient is jointly holomorphic in $z,\xi'$ inside the
+circle for these parameters. Multiplying it by $Q$ gives $\widehat f$
+by the identity on generic lines and continuity. This proves removability
+everywhere.
+
+If $\overline D\subset B_R$, the entire quotient has a bound
+$C e^{R|\operatorname{Im}\xi|}$. Indeed take a circle in the $z$ variable
+around the given point with radius between one and two, at distance
+at least $1/(4m)$ from every root (the excluded radii have total length
+at most $1/2$). On it $|Q|$ is bounded below uniformly by factorization,
+and $|\widehat f|\le |D|e^{R(|\operatorname{Im}\xi|+2)}$. Apply the maximum
+principle. On real space ellipticity at infinity and Plancherel give
+an inverse transform $v\in H^m$ solving $Q(\Dop)v=f$.
+
+For clarity, compact support follows by pairing with any smooth test
+function $\phi$ compactly supported in $x\cdot a>R+\delta$, for a
+unit $a$ and $\delta>0$. In the inverse Fourier pairing shift the contour
+to $\xi+\ii T a$, $T>0$. There $\widehat\phi(-\xi-\ii T a)$ is bounded
+by $C_l(1+T)^l(1+|\xi|)^{-l}e^{-(R+\delta)T}$ for any integer $l$,
+by integration by parts in the real oscillation. For $l>3$ this justifies
+the shift by Cauchy's theorem along $a$ and makes the pairing tend to
+zero. Thus $v$ vanishes outside the ball. On the connected exterior
+it is analytic by ellipticity (details below), hence zero; the boundary
+is null. Apply Lemma~\ref{crit} after phase removal.
+\end{proof}

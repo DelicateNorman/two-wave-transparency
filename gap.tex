@@ -1,0 +1,47 @@
+\clearpage
+\section{The signed radial moment cannot be that large}
+
+For $3<n\le3+10^{-6}$, $G_n(h)$ increases up to $\pi/(2n)$,
+decreases to $h_*=3\pi/(2n)$, then increases to $L=\pi/2$.
+But $G_n(L)<0$, so there is a single zero in $(0,L)$.
+Since $H$ is nonincreasing, $G=G_n(H)$ has its negative part $N$
+at the start of the $s$ interval and its positive part $P$ at the end.
+Both have the same nonzero integral $m$ by $M_0=0$, $M_1>0$.
+
+The slight upturn in $G_n$ near $L$ needs care. We have
+\[
+ -G_n(L)=\frac{\sin(\epsilon\pi/2)}{n^2-1}\ge\epsilon/9,\qquad
+ G_n(L)-G_n(h_*)\le\int_{h_*}^L\cos z\dd z
+                   \le (L-h_*)^2/2\le\epsilon^2 .
+\]
+Consequently $N$ admits a nonincreasing majorant $\widetilde N$ with
+$N\le\widetilde N\le1.01N$. Simply replace $-G_n(H)$ by $-G_n(h_*)$
+where $H\ge h_*$. On the rest of the interval the positive part
+of $-G_n(H)$ already decreases with $s$.
+
+Let $V$ be a random variable with density $N/m$. For any nonnegative
+function $\phi$, its expectation is at most $1.01$ times the largest
+average of $\phi$ over an initial interval $[0,r]$. Indeed use the
+superlevel sets of $\widetilde N$ and integrate in the level.
+Take $\phi(s)=s$ and $\phi(s)=4s/3-s^2$, the latter with initial
+average $(2r-r^2)/3\le1/3$. Hence
+\[
+ \mathbb E V\le0.505,\qquad
+ \rho=\frac{1-\mathbb E V^2}{1-\mathbb E V}
+   \le\frac43+\frac{0.01}{3(1-0.505)}<1.35.
+\]
+In the second formula use
+$1-\mathbb E V^2-\frac43(1-\mathbb E V)=
+\mathbb E(4V/3-V^2)-1/3$.
+
+Let $U$ have density $P/m$, and take a separation point $a$ with
+$V\le a\le U$ almost surely. The number $\rho$ is a weighted average of
+$1+V$ with weights $1-V$, hence at most $1+a$.
+Thus $(1-U)(1+U-\rho)\ge0$. Taking expectations yields
+\[
+ \mathbb E U^2-\rho\mathbb E U
+     \le 1-\rho=\mathbb E V^2-\rho\mathbb E V.
+\]
+As $M_j=m(\mathbb E U^j-\mathbb E V^j)$ and $M_1>0$, this gives
+$M_2/M_1\le\rho$, contradicting \eqref{large}. This completes
+Theorem~\ref{range}.

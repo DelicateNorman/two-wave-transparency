@@ -1,0 +1,51 @@
+\clearpage
+\section{Evolving a domain with all moments fixed}
+
+Let $K$ be the first positive zero of $\sin K-K\cos K$, lying in
+$(\pi,3\pi/2)$ by differentiation. Use the unit ball $B$ initially.
+For every $\theta\in\sphere$,
+\[
+ \int_B e^{-\ii K\theta\cdot x}\dd x
+   =4\pi(\sin K-K\cos K)/K^3=0 .
+\]
+For a fixed unit vector $e$ define
+$f_t(x)=\cos(\sqrt t\,e\cdot x)$ by its power series at $t=0$.
+The parameter $t$ is not physical time. We keep $K$ fixed and set
+$k=\sqrt t$ for positive $t$. Seek domains $D_t$ of radius
+$R(t,\omega)=1+h(t,\omega)$ in direction $\omega\in\sphere$, with $h$
+even under $\omega\mapsto-\omega$ and $h(0)=0$.
+
+For a candidate $h$, solve the even Dirichlet problem
+\begin{equation}\label{dir}
+ (\Delta+K^2)g=\partial_t f_t\quad\text{in }D_t,\qquad
+ g|_{\partial D_t}=0 .
+\end{equation}
+The derivative on the right is at fixed $x$. The proposed radial velocity is
+\begin{equation}\label{ode}
+ \partial_t h=\mathcal V(t,h;e)
+ =-\left(1+\frac{|\nabla_S R|^2}{R^2}\right)
+       \frac{\partial_r g(R\omega)}{f_t(R\omega)} .
+\end{equation}
+Indeed $\omega\cdot\nu=(1+|\nabla_S R|^2/R^2)^{-1/2}$ for the outward
+normal, and $\partial_r g=(\omega\cdot\nu)\partial_\nu g$.
+Thus the normal speed is $-\partial_\nu g/f_t$. For any entire
+solution $v$ of $(\Delta+K^2)v=0$, differentiation in polar coordinates
+and Green's identity give
+\[
+ \frac{\dd}{\dd t}\int_{D_t}f_t v\dd x
+ =\int_{D_t}(\partial_t f_t)v\dd x-\int_{\partial D_t}v\partial_\nu g\dd S
+ =0 .
+\]
+Only plane-wave tests and their initial zero moments are needed.
+
+\paragraph{The odd resonance.}
+On the unit ball, $\Delta+K^2$ with zero Dirichlet data has no even kernel.
+Indeed the regular radial mode of order zero is proportional to
+$\sin(Kr)/r$, nonzero at $r=1$. At degree one the regular radial factor
+$(\sin(Kr)-Kr\cos(Kr))/r^2$ is positive for $0<r<1$ and zero at $1$;
+this degree is odd. For degrees $\ell\ge2$, the radial Rayleigh quotient
+has numerator $\int_0^1(r^2|v'|^2+\ell(\ell+1)|v|^2)\dd r$ and denominator
+$\int_0^1 r^2|v|^2\dd r$. At $\ell=1$ it is at least $K^2$, by the
+positive first mode (or substitute $v$ equal to this mode times a
+function and integrate by parts). Raising $\ell$ increases it strictly.
+This proves the assertion by spherical harmonics.

@@ -1,0 +1,52 @@
+\thispagestyle{plain}
+\noindent{\sffamily\small\color{sea} ELECTROMAGNETISM \quad / \quad INVERSE SCATTERING \quad / \quad 19 DECEMBER 2026}\par
+\medskip
+{\raggedright\noindent\LARGE\bfseries\color{ink}
+Exact transparency with two plane waves in a homogeneous dielectric\par}
+\medskip
+\noindent Xinglang Zhang (Independent Researcher) \quad and \quad Zhiqing Cui (HKUST)\\
+{\small Equal contributions (50\% each), including supervision and computing resources.}
+\bigskip
+
+\noindent\textbf{Abstract.}
+A single travelling plane wave cannot pass without scattering through a
+bounded homogeneous dielectric in vacuum with Lipschitz boundary and
+connected exterior. We show that two waves suffice, but only in the form
+of a standing wave with a common polarization. We construct smooth strictly
+convex examples in three dimensions for every sufficiently large refractive
+index. The construction evolves the domain while fixing all interior
+Helmholtz moments. Angular polynomial degree compensates exactly for the
+loss of one derivative in the boundary velocity. For a body of revolution
+symmetric about the antinode and strictly between its neighboring nodes,
+the relative index must exceed $3+10^{-6}$. We ask for its sharp infimum.
+We also treat one wave in a general positive definite crystal.
+
+\section{Statements}
+In vacuum units use time dependence $e^{-\ii k t}$ with $k>0$.
+A body $D\subset\R^3$ is a nonempty bounded Lipschitz domain with
+connected $\R^3\setminus\overline D$. Inside it take relative permittivity
+$n^2I$, $n>1$, and relative permeability $I$; outside both are $I$.
+Exact transparency means there is a distributional Maxwell field, locally
+square integrable, equal to the incident field in the open exterior.
+The incident electric field is a sum of waves $b_j e^{\ii k d_j\cdot x}$
+with distinct $d_j\in\sphere$ and nonzero $b_j\in\C^3$, $d_j\cdot b_j=0$.
+All dot products are bilinear unless a conjugation is indicated.
+
+\begin{thm}\label{pair}
+One such wave never gives exact transparency. Two can do so only when
+$d_2=-d_1$ and $b_2=\lambda b_1$, $|\lambda|=1$. Up to translation, rotation
+and amplitude this gives an electric field $b\cos(kz)$, $b\perp e_3$.
+\end{thm}
+
+\begin{thm}\label{range}
+For every sufficiently large $n$ and every $k>0$ there is a smooth
+strictly convex body of revolution about the $z$-axis, symmetric in $z$
+and with $|kz|<\pi/2$ throughout its closure, transparent to $b\cos(kz)$
+for every transverse $b$. Conversely every such body requires
+$n>3+10^{-6}$.
+\end{thm}
+
+\par\smallskip\noindent\includegraphics[width=\linewidth]{wave.pdf}\par
+{\small\noindent Left: schematic only. Right: the leading change relative
+to the radius of the reference ball, plotted against the absolute cosine
+of the polar angle. See \eqref{deform} with $t=K^2/n^2$.\par}

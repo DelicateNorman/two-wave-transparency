@@ -1,0 +1,52 @@
+\clearpage
+\section{A critical-point test for polynomial symbols}\label{critical}
+
+We now treat the one-wave question even for homogeneous anisotropic
+permittivity and permeability. The next argument replaces the rotation
+in Section~3. Use $\Dop=-\ii\nabla$ and
+$\widehat u(\xi)=\int e^{-\ii x\cdot\xi}u(x)\dd x$.
+
+\begin{lem}\label{crit}
+Let $P$ be a nonconstant real polynomial of degree $m$ in dimension
+$d\ge2$. Suppose $u\in H^m(\R^d)$ vanishes a.e.\ outside a bounded
+Lipschitz domain $D$ and
+\[
+                     P(\Dop)u=\1_D .
+\]
+Then $P(0)\ne0$ and $\nabla P(0)=0$.
+\end{lem}
+
+\begin{proof}
+Integration gives $P(0)\int u=|D|$. For $i\ne j$ set
+\[
+ X_i(\xi)=\xi_i P_j(\xi),\qquad X_j(\xi)=-\xi_i P_i(\xi),\qquad
+ X_\ell=0\ (\ell\ne i,j),
+\]
+where $P_j=\partial_{\xi_j}P$. This real vector polynomial of degree
+at most $m$ satisfies
+$X(0)=0$, $X\cdot\nabla P=0$ and $\diver X=P_j$.
+Use the formally self-adjoint operator
+\[
+ T=\tfrac12\sum_\ell\big(x_\ell X_\ell(\Dop)+X_\ell(\Dop)x_\ell\big).
+\]
+Since $[P(\Dop),x_\ell]=-\ii P_\ell(\Dop)$, $T$ commutes with
+$P(\Dop)$. Thus $\int\overline{P(\Dop)u}\,Tu$ is real. First prove
+this on smooth compactly supported functions by transposition; then
+approximate in $H^m$ within a fixed large ball. Both factors in the
+integral converge in $L^2$.
+
+On the other hand $Tu=0$ a.e.\ off $D$, since all its terms are
+derivatives of order at most $m$ of functions supported in $\overline D$
+and the boundary is null. Thus the real integral equals
+\[
+ \int Tu=\widehat{Tu}(0)=
+ \frac{\ii}{2}(\diver X)(0)\widehat u(0)
+           =\frac{\ii P_j(0)|D|}{2P(0)} .
+\]
+The middle equality follows by transforming multiplication by $x_\ell$
+to $\ii\partial_{\xi_\ell}$ and using $X(0)=0$. Hence $P_j(0)=0$.
+\end{proof}
+
+In particular for a polynomial $Q$ and source $e^{\ii p\cdot x}\1_D$
+with real $p$, removing the phase replaces $Q(\Dop)$ by
+$P(\Dop)=Q(\Dop+p)$. Thus $p$ must be a critical point of $Q$.

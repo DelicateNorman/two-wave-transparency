@@ -1,0 +1,46 @@
+\clearpage
+\section{Two details of the polynomial argument}
+
+\paragraph{Interior analyticity.}
+Here are elementary estimates for the continuation used in Lemma~\ref{divide}.
+Work in a ball of radius $r\le1$ compactly contained in the exterior.
+By ellipticity and Plancherel, for compactly supported smooth $\psi$,
+\[
+ \max_{|\alpha|=m}\|\partial^\alpha\psi\|_2
+ \le C(\|Q(\Dop)\psi\|_2+\|\psi\|_2).
+\]
+Mollify $v$ on the ball, keeping the homogeneous equation there;
+the $H^m$ norm is bounded by a common $B$ from the global norm.
+Call the smooth function $v_\epsilon$. For $N\ge m$ let
+$\delta=r/(2N)$ and $A_j$ be the maximum $L^2$ norm of its derivatives
+of order $j$ on the concentric ball of radius $r-j\delta$.
+We have $A_j\le B$ through $j=m$. For $m<j\le N$ apply the estimate
+to derivatives of order $j-m$ multiplied by a cutoff equal to one on
+the $j$-th ball and supported in the $(j-1)$-st, with derivatives of
+order $l\le m$ bounded by $C_l\delta^{-l}$. Commuting through the cutoff
+leaves
+\[
+                   A_j\le C'\sum_{l=1}^m\delta^{-l}A_{j-l}.
+\]
+Indeed a term of order $j-l$ has at most $l$ derivatives on the cutoff.
+Only a bounded number of terms occur, independent of $j$. Induction
+gives $A_N\le B(C''/\delta)^N$. Passing to the limit yields bounds
+$B(C_r)^N N!$ on the half ball. Applying local $H^2$ embedding on a
+smaller ball to each derivative absorbs the two extra orders into a
+larger exponential factor. Taylor's formula gives analyticity.
+
+\paragraph{A sign test off real space.}
+For the same quotient, $Q(p+\ii y)$ is nonzero for every real $y$:
+indeed $\widehat f(p+\ii y)=\int_D e^{y\cdot x}\dd x>0$.
+If $Q$ has degree four with positive leading form then
+\begin{equation}\label{sign}
+                             Q(p)>0 .
+\end{equation}
+To see this, deform $y$ along a ray from zero to a large radius,
+along a semicircle there, and back along the opposite ray. The image
+of the arc lies in the right half-plane by uniform leading-term
+dominance. If $Q(p)<0$, a continuous argument starts at $\pi$ and
+reaches an angle close to $2\pi j$ on the arc. Conjugation symmetry
+on the return gives final angle $4\pi j-\pi$, a nonzero odd winding
+relative to the start. This contradicts contraction of the loop in
+real $y$-space, on which the image never vanishes.

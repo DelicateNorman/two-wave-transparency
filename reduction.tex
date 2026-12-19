@@ -1,0 +1,54 @@
+\clearpage
+\section{A scalar criterion for a common polarization}
+The equations, in the convention of \cite[(1.3)--(1.5)]{LWZ} with
+conductivity zero, are
+\[
+ \curl E=\ii k\mu H,\qquad \curl H=-\ii k\varepsilon E.
+\]
+Distributional testing across the interface includes the transmission
+conditions. A field difference zero in the open exterior automatically
+satisfies the outgoing condition. Put $K=nk$, $\gamma=K^2-k^2$,
+and $P_\theta=I-\theta\theta^\top$.
+
+\begin{lem}\label{test}
+For transparency to incident electric field $E_0$, necessarily
+\begin{equation}\label{projection}
+ P_\theta\int_D E_0(x)e^{-\ii K\theta\cdot x}\dd x=0
+                     \qquad(\theta\in\sphere).
+\end{equation}
+If $E_0=b f$ for constant $b\ne0$, this is equivalent to
+\begin{equation}\label{mom}
+           \int_D f(x)e^{-\ii K\theta\cdot x}\dd x=0
+                     \qquad(\theta\in\sphere)
+\end{equation}
+and is also sufficient.
+\end{lem}
+
+\begin{proof}
+$W=E-E_0$ is zero a.e.\ off $D$, since the boundary has zero volume.
+Eliminating $H$ and moving the interior coefficient to the left gives
+\[
+      (\curl\curl-K^2)W=\gamma\1_D E_0
+\]
+on all of space. At frequency $K\theta$ the symbol on the left is
+$-K^2\theta\theta^\top$, giving \eqref{projection}. For constant $b$
+the set where $P_\theta b\ne0$ is dense. This gives \eqref{mom}.
+
+Use the following consequence of Fourier division: under \eqref{mom}
+there is $w\in H^2(\R^3)$, zero a.e.\ off $D$, with
+$(\Delta+K^2)w=f\1_D$. Here $f$ is smooth and bounded on $\overline D$.
+Indeed divide the Fourier transform of $f\1_D$ by $K^2-|\xi|^2$.
+The quotient is bounded near the sphere by a radial mean value estimate,
+and has the required high frequency bound by Plancherel. In the exterior
+of a large ball, each spherical harmonic coefficient times radius solves
+$y''+(K^2-\ell(\ell+1)/r^2)y=0$ with $y,y'\in L^2(\dd r)$.
+The absolute derivative of $|y'|^2+K^2|y|^2$ is bounded by that energy
+times $\ell(\ell+1)/(Kr^2)$, so a positive value would preclude
+integrability. Analytic continuation gives vanishing on the connected
+exterior. See also \cite[p.~3]{rotation}.
+
+Now set $W=-\gamma(bw+K^{-2}\nabla\diver(bw))$. It is in $L^2$,
+supported in $\overline D$, and its curl is $-\gamma\curl(bw)$.
+The identity $\curl\curl=\nabla\diver-\Delta$ verifies the equation
+for $W$. Hence $E=E_0+W$, $H=(\ii k)^{-1}\curl E$ give the desired field.
+\end{proof}

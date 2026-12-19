@@ -1,0 +1,49 @@
+\clearpage
+\section{Two tilted moments}
+
+Write $G=G_n(H)$ and $M_j=\int_0^1s^j G\dd s$. For transverse squared
+frequency $\lambda\ge0$ near zero we have
+\[
+ \int_0^1 J_0(R\sqrt{\lambda s})\,
+           G_{\sqrt{n^2-\lambda}}(H(s))\dd s=0 .
+\]
+This follows by cylindrical integration of \eqref{mom}. Here $J_0$ is
+the average of $e^{-\ii u\cos\varphi}$ over azimuth, evaluated at $u$.
+The two factors have expansions
+\[
+ 1-\tfrac14 R^2s\lambda+\tfrac1{64}R^4s^2\lambda^2+O(\lambda^3),
+ \qquad G+B\lambda+C\lambda^2+O(\lambda^3)
+\]
+where
+\begin{align*}
+ B&=\int_0^H \cos z\,\frac{z\sin(nz)}{2n}\dd z,\\
+ C&=\int_0^H \cos z\left(\frac{z\sin(nz)}{8n^3}
+                         -\frac{z^2\cos(nz)}{8n^2}\right)\dd z .
+\end{align*}
+The expansions are uniform in $s$ at each fixed finite $R$. Comparing
+coefficients, with unmarked integrals over $0\le s\le1$,
+\begin{equation}\label{tilt}
+ M_0=0,\qquad R^2 M_1=4\int B,\qquad
+ R^4 M_2=16R^2\int sB-64\int C.
+\end{equation}
+
+At $H=L$, $n=3$, the value of $B$ is
+$B_*=-\partial_n G_n(L)|_{n=3}/6=\pi/96$. The integrand without the
+factor $\cos z$ changes by at most $\epsilon$ when $n$ changes by
+$\epsilon$: its $n$ derivative has absolute value at most
+$L^2/6+L/18<1$. The missing interval above $H$ costs at most
+$(L/6)(1-\sin H)$. Thus \eqref{small} gives
+\[
+ \int|B-B_*|<0.005,\qquad \int B>0.027,\qquad |C|<1 .
+\]
+In particular $M_1>0$. By $G_3\ge0$ we have $G\ge-\epsilon$, so the
+integrals of both its negative and positive parts are at most $\epsilon$.
+Hence $M_1\le\epsilon$ and $R^{-2}\le\epsilon/(4\int B)$.
+By \eqref{tilt},
+\begin{equation}\label{large}
+ \frac{M_2}{M_1}
+ =4\frac{\int sB}{\int B}-\frac{16\int C}{R^2\int B}
+ \ge 2-\frac{2(0.005)}{0.027}
+          -\frac{4\cdot10^{-6}}{(0.027)^2}>\frac32 .
+\end{equation}
+Here we used $|\int(s-1/2)B|\le\tfrac12\int|B-B_*|$.

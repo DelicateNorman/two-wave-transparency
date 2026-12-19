@@ -1,0 +1,42 @@
+\clearpage
+\section{The axial test and the first node}
+
+We prove the other direction of Theorem~\ref{range}. Rescale to $k=1$.
+Write $L=\pi/2$, let $R$ be the maximum cylindrical radius and use
+$s=r^2/R^2\in[0,1]$. Up to null sets the vertical section is
+$-H(s)<z<H(s)$. Strict convexity and the symmetries give $H>0$ in $[0,1)$,
+$H(1)=0$, $H(0)<L$. The upper boundary is concave and nonincreasing
+as a function of $r$, so
+\[
+                    H(s)\ge H(0)(1-\sqrt s).
+\]
+Because the area element in a horizontal disk is constant times $\dd s$
+after angular averaging, the axial direction of \eqref{mom} gives
+\begin{equation}\label{axial}
+ \int_0^1 G_n(H(s))\dd s=0,\qquad G_n(h)=\int_0^h\cos z\cos(nz)\dd z .
+\end{equation}
+For $1<n\le3$ the integrand changes sign at most once on $(0,L)$, from
+positive to negative, and
+\[
+ G_n(L)=-\cos(n\pi/2)/(n^2-1)\ge0 .
+\]
+Thus $G_n$ is positive on $(0,L)$, a contradiction. At the limiting
+index $3$ one has $G_3(h)=\sin h\cos^3 h$.
+
+\paragraph{Concentration near the slab.}
+Suppose $n=3+\epsilon$, $0<\epsilon\le10^{-6}$. Since
+$|G_n(h)-G_3(h)|\le\epsilon\int_0^h z\cos z\dd z\le\epsilon$,
+\[
+ \int_0^1\sin H\cos^3 H\dd s\le\epsilon,\qquad
+ |G_n(h)-G_3(h)|\le\epsilon h^2/2 .
+\]
+On $0<h\le1$, $\sin h\ge2h/\pi$ and $\cos h\ge1/2$; therefore
+$G_n(h)>0$ there and $H(0)>1$. The set where $H<1/200$ has length
+at most $1/100$ by the height bound. Elsewhere $\sin H\ge1/(100\pi)$.
+By H\"older on this latter set and $1-\sin H\le\cos^2 H$,
+\begin{equation}\label{small}
+ \int_0^1(1-\sin H)\dd s
+ \le \frac1{100}+(100\pi\epsilon)^{2/3}<0.016 .
+\end{equation}
+The estimate controls nearly cylindrical shapes even if $R$ is unbounded;
+no aspect ratio assumption is imposed.

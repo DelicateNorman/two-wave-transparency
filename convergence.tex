@@ -1,0 +1,48 @@
+\clearpage
+\section{Convergence despite one lost derivative}
+
+Fix $0<\alpha<1$. Use even spaces $X=C^{3,\alpha}(\sphere)$,
+$Y=C^{2,\alpha}(\sphere)$, with equivalent rotation-invariant norms.
+Near $(t,h)=(0,0)$ the velocity in \eqref{ode} is analytic into $Y$
+for $h\in X$. To see this, pull \eqref{dir} back to $B$ by
+$r\omega\mapsto r(1+\chi(r)h(\omega))\omega$, where a smooth radial
+cutoff is zero near zero and one near one. This is an odd diffeomorphism
+for small real $h$. Its pulled-back operator from even $C^{3,\alpha}$
+functions with zero boundary data to even $C^{1,\alpha}$ is analytic
+in $h$: use the chain rule and the inverse Jacobian near the identity.
+At the ball it is invertible by the global Schauder Dirichlet theorem
+for the Laplacian on a smooth ball, compactness of the lower order
+perturbation and the kernel check above. Thus its inverse is analytic by
+a Neumann series. The pulled-back source is analytic by the cosine series;
+the derivative trace belongs to $Y$, and division in \eqref{ode} is near
+division by one. All these statements allow local complexification,
+using bilinear squares. We may expand
+\[
+ \mathcal V(t,h;e)=\sum_{j,l\ge0}t^j V_{jl}(e)[h,\ldots,h],\quad
+ \|V_{jl}(e)\|_{X^l\to Y}\le C A^{j+l}
+\]
+by Cauchy estimates and polarization (absorb $l^l/l!\le e^l$ into $A$).
+Constants are uniform for unit directions. Each $V_{jl}$ is polynomial
+homogeneous of degree $2j+2$ in $e$: powers of $t$ in $f_t$ have twice
+their order as degree, and the single differentiated source adds two.
+
+\paragraph{Finite angular degree.}
+Recursively put $h=\sum_{m\ge1}h_m t^m$, determining $m h_m$ from the
+coefficient of order $m-1$ in the velocity. Inductively $h_m(\omega;e)$
+is polynomial homogeneous of degree $2m$ in $e$. It is invariant under
+simultaneous rotations of $\omega,e$ by covariance and uniqueness of the
+recursion. A rotation interchanges any two unit vectors, so
+$h_m(\omega;e)=h_m(e;\omega)$. Thus $h_m$ is a spherical polynomial of
+degree at most $2m$ in $\omega$, making the next step well defined in $X$.
+
+\paragraph{Estimate.}
+A spherical polynomial $v$ of degree at most $N\ge1$ satisfies
+$\|v\|_X\le C_0 N\|v\|_Y$. Indeed, rotate it about any coordinate axis.
+The orbit is a $Y$-valued trigonometric polynomial of degree at most $N$
+and constant norm. Each norm-one linear functional gives a Laurent
+polynomial bounded by $\|v\|_Y$ on the circle, hence by
+$e^{N|\operatorname{Im} z|}\|v\|_Y$ at complex angle $z$ by the maximum
+principle inside and outside. Cauchy's estimate at radius $1/N$ bounds
+the rotation derivative in $Y$ by $e N\|v\|_Y$. The rotation fields span
+the tangent planes; in finitely many charts coordinate derivatives are
+smooth linear combinations of them. This gives the stated bound.

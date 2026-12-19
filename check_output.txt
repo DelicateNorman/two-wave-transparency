@@ -1,0 +1,32 @@
+$ python3 -B jets.py
+h1: (5*u**2 - 1)/(2*K**2)
+h2 x : -(K**2 - 235)/(8*K**4*(K**2 - 35))
+h2 y : -5*(9*K**2 - 115)/(4*K**4*(K**2 - 35))
+h2 z : (16*K**4 - 135*K**2 - 7875)/(24*K**4*(K**2 - 35))
+rejected: wrong h1; missing radial derivative; missing Jacobian term
+
+$ python3 -B angular.py
+K ~ 4.493409457909; h2 coefficients ~ -0.004447596 0.013813571 0.028145499
+13 angles, 18 x 18 x 36 nodes: all three jets below 2e-13; omitting quartic detected
+13 angles, 32 x 32 x 64 nodes: all three jets below 2e-13; omitting quartic detected
+
+$ python3 -B bounds.py
+signed-moment ratio: lower 1184/729 upper 398/297 separation 2278/8019
+axial primitive, endpoint, slope, direct order 0/2/4 azimuthal averages verified
+
+$ python3 -B maxwell.py
+curl-curl reduction exact; both wrong longitudinal terms rejected
+3 exact determinant checks; 9 radial factorizations; wrong congruence rejected
+shifted quartic multiplier in all coordinates exact; reversed sign rejected
+
+$ python3 -B exclude.py thin.json
+order 0 [+/- 9.87e-3]
+order 2 [0.02 +/- 3.60e-3]
+order 4 [-0.001 +/- 8.48e-4]
+EXCLUDED ?+-
+
+$ python3 -B controls.py
+order 0 alone inconclusive; orders 2 and 4 exclude the whole box
+coarse enclosure inconclusive; short-height box excluded axially
+rejected 9 invalid certificates
+48 Arb derivative enclosures overlap independent rational series

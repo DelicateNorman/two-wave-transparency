@@ -1,0 +1,95 @@
+\clearpage
+\section{One wave in a positive definite crystal}\label{crystal}
+
+\begin{thm}\label{tensor}
+Let $\varepsilon,\mu$ inside $D$ be any constant real symmetric positive
+definite matrices, with both equal to the identity outside. A vacuum
+wave $(b,h)e^{\ii k d\cdot x}$, $|d|=1$, $d\cdot b=0$, $h=d\times b$,
+is exactly transparent if and only if
+\[
+                 (\varepsilon-I)b=0,\qquad(\mu-I)h=0 .
+\]
+\end{thm}
+
+\begin{proof}
+Scale to $k=1$. Write $M=\diag(\varepsilon,\mu)$ and
+$C_\xi(E,H)=(-\xi\times H,\xi\times E)$. The total field solves
+$C_{\Dop}(E,H)=M(E,H)$ inside. Subtracting the incident wave from
+the whole-space equation under transparency gives for the compact
+field difference $W$
+\[
+ (C_{\Dop}-M)W=f\,a,\qquad
+ f=\1_D e^{\ii d\cdot x},\quad a=(M-I)(b,h).
+\]
+Indeed $W$ is zero a.e.\ off $D$. If $a=0$ the incident field itself
+works. Assume $a\ne0$.
+
+Some entry of $(C_\xi-M)^{-1}a$ is a non-polynomial rational function.
+Otherwise restrict to any real line $\xi=t u$ through zero. Diagonalizing
+the real symmetric $M^{-1/2}C_u M^{-1/2}$ shows that the inverse applied
+to $a$ is bounded for large $t$, hence constant on this line. A single
+constant vector would then be annihilated by all $C_u$, forcing it,
+and hence $a$, to vanish. Choose a non-polynomial entry $N/Q$ in lowest
+terms, normalizing $Q(0)=1$. Then $Q$ divides $\det(C_\xi-M)$ up to
+constants and $Q\widehat W_j=N\widehat f$. Every restriction
+$Q(tu)$ has only real roots by the same symmetric diagonalization.
+Its constant term is one, so $Q$ has real coefficients.
+
+\paragraph{Which denominator?}
+The determinant is even, of degree four, with positive leading form.
+In fact congruence by $\diag(S,S)$ for $S=\mu^{-1/2}$ takes $M$ to
+$\diag(A,I)$ with $A=S^\top\varepsilon S$, and $C_\xi$ to
+$C_{\eta}$ with $\eta=(\det S)S^{-1}\xi$ by the cross-product identity.
+The transformed determinant is, by a block elimination,
+\[
+ \det(A-|\eta|^2 I+\eta\eta^\top)
+ =|\eta|^2(\eta^\top A\eta)
+  -\eta^\top((\operatorname{tr}A)A-A^2)\eta+\det A ,
+\]
+also \cite[Eq.~(7)]{Fresnel} in principal axes. Congruence changes
+the determinant by a positive constant only. Thus $Q$ is elliptic.
+A real odd-degree leading form would vanish in a real direction by
+continuity, so $Q$ has degree two or four.
+\clearpage
+If $Q$ is quadratic, it is irreducible over $\R$ by the same argument
+on leading forms. It must be even: otherwise $Q(\xi)$ and $Q(-\xi)$
+would be distinct normalized factors and their product would exhaust
+the determinant. The leading form would then be a square up to a scalar.
+The two positive quadratics $|\eta|^2$ and $\eta^\top A\eta$ are
+irreducible over $\R$, so this requires $A=\alpha I$. But then the
+determinant in the new variables is $\alpha(|\eta|^2-\alpha)^2$, with
+only an even irreducible factor. Thus $Q$ is an even definite quadratic
+up to its constant term, and $\nabla Q(d)\ne0$, contradicting
+Lemmas~\ref{crit}--\ref{divide}.
+
+If $Q$ has degree four it is the normalized determinant. Along the
+incident ray it is
+\[
+         Q(td)=(1-\lambda_1^2 t^2)(1-\lambda_2^2 t^2),
+                    \qquad \lambda_1,\lambda_2>0 .
+\]
+Indeed the symmetric normalized matrix has rank four and its nonzero
+eigenvalues are paired by the sign flip on the magnetic block.
+The only positive stationary point is the minimum as a function of $t^2$,
+with value
+$-(\lambda_1^2-\lambda_2^2)^2/(4\lambda_1^2\lambda_2^2)\le0$.
+But the quotient lemmas give $\nabla Q(d)=0$ while \eqref{sign}
+gives $Q(d)>0$, a contradiction.
+\end{proof}
+
+\paragraph{Sharp exception.}
+For propagation along $e_3$, take electric polarization $e_1$ and
+magnetic polarization $e_2$. Any positive diagonal permittivity whose
+first entry is one and positive diagonal permeability whose second
+entry is one leave this wave unchanged, even if the other entries are
+different from one. The statement would be false without the exception.
+There is no claim for spatially varying media, signed coefficients,
+absorption, or magnetoelectric coupling.
+
+\paragraph{Scope of the two-wave question.}
+Theorem~\ref{tensor} classifies a single wave only. The open optimization
+problem uses the scalar pair $(n^2 I,I)$, so the exception cannot occur.
+The two-wave reduction has a different ingredient: testing at a fixed
+sphere separates two linearly independent polarizations, and the remaining
+common polarization allows the explicit longitudinal correction in
+Lemma~\ref{test}.

@@ -1,0 +1,51 @@
+\clearpage
+\section{Why the waves must be counterpropagating}
+
+\begin{proof}[Proof of Theorem~\ref{pair}]
+First consider $E_0=bf$ and suppose, in orthonormal coordinates,
+\[
+               f(x)=e^{\ii p x_1}h(x_3),\qquad p>0 ,
+\]
+where $h$ is a nonzero finite sum of exponentials. By Lemma~\ref{test}
+we may take $u=e^{-\ii p x_1}w$ of compact support with
+\[
+ Lu=h(x_3)\1_D,\qquad L=\Delta+2\ii p\partial_1+K^2-p^2 .
+\]
+As in \cite[Lemma~2]{rotation}, put
+$J=x_1\partial_2-x_2\partial_1$ and $M=J\partial_2+\partial_2J$.
+Both $L,M$ are formally self-adjoint and $[L,M]=4\ii p\partial_{22}$.
+Integration by parts for smooth compactly supported functions and then
+approximation in $H^2$ on a fixed large ball give
+\[
+        \operatorname{Im}\int\overline{Lu}\,Mu\dd x
+                        =-2p\|\partial_2u\|_2^2 .
+\]
+But $Mu=0$ a.e.\ off $D$, so the integral is
+$\int_{\R^3}\overline{h(x_3)}Mu\dd x=0$: all differentiations in $M$
+are transverse to the variable of $h$, and $M h=0$.
+This forces $u=0$ by square integrability, a contradiction.
+
+This excludes a single wave ($h$ constant). For two non-antipodal directions
+with proportional polarizations, choose the first coordinate along
+$d_1+d_2$ and the third along $d_1-d_2$. These axes are orthogonal,
+$p=k|d_1+d_2|/2>0$, and the displayed form applies.
+
+If $b_1,b_2$ are complex linearly independent, then $P_\theta b_1$ and
+$P_\theta b_2$ are independent for the dense set of real directions with
+$\theta\cdot(b_1\times b_2)\ne0$. Thus each of the two scalar integrals
+must vanish separately in \eqref{projection}, hence everywhere by
+continuity. This contradicts the single-wave argument for either term,
+also for antipodal incidence.
+
+Finally, in the antipodal proportional case, write
+$f=e^{\ii kz}+\lambda e^{-\ii kz}$. If \eqref{mom} holds for $f$ it
+also holds for $\bar f$, by reversing $\theta$ and conjugating.
+If $|\lambda|\ne1$ these two functions span the two exponentials, again
+impossible. For $|\lambda|=1$ a translation along the axis and a scalar
+multiple give the cosine.
+\end{proof}
+
+The remaining sections construct a body for this last case and prove a
+strict lower bound on its index. The extension to one incident wave in
+anisotropic media in Sections~\ref{critical}--\ref{crystal} is independent
+of the construction.

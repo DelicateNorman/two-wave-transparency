@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,newtxtext,newtxmath}
+\usepackage[scaled=.93]{helvet}
+\usepackage[margin=1in,headheight=16pt]{geometry}
+\usepackage{xcolor,fancyhdr,microtype,graphicx}
+\definecolor{sea}{HTML}{00635E}
+\definecolor{ink}{HTML}{142F4B}
+\usepackage[colorlinks,urlcolor=sea,linkcolor=sea,citecolor=sea,
+pdftitle={Exact transparency with two plane waves in a homogeneous dielectric},
+pdfauthor={Xinglang Zhang and Zhiqing Cui}]{hyperref}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\sffamily\small\color{sea}Two-wave transparency}
+\fancyhead[R]{\sffamily\small Zhang \& Cui}\fancyfoot[C]{\thepage}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{prop}[thm]{Proposition}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\B}{\mathbb B}
+\newcommand{\F}{\mathcal F}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Int}{\operatorname{int}}
+\newcommand{\1}{\mathbf 1}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\ext}{\mathcal O}
+\newcommand{\vac}{\mathcal V}
+\newcommand{\hull}{\mathcal H}
+\newcommand{\norm}[1]{\lVert #1\rVert_2}
+\newcommand{\sphere}{\mathbb S^2}
+\newcommand{\cc}{\mathcal C}
+\newcommand{\Dop}{\mathcal D}
+\newcommand{\curl}{\operatorname{curl}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\diver}{\operatorname{div}}
+\begin{document}
+\input{results}
+\input{reduction}
+\input{pair}
+\input{motion}
+\input{convergence}
+\input{shape}
+\input{axial}
+\input{moments}
+\input{gap}
+\input{quartic}
+\input{division}
+\input{analytic}
+\input{maxwell}
+\input{literature}
+\end{document}

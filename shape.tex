@@ -1,0 +1,51 @@
+\clearpage
+\section{An exact branch and its first deformation}
+
+Write $b_m=\sup_{|e|=1}\|h_m\|_X$. The degree estimate cancels the time
+differentiation factor:
+\[
+ b_m\le 2 C_0 C\,[t^{m-1}]
+  \frac{1}{(1-At)(1-A\sum_{i<m}b_i t^i)} .
+\]
+Hence the coefficients are dominated by those of the scalar series
+$Y_*(t)$ with $Y_*(0)=0$,
+\[
+       Y_*=\frac{2C_0 C\,t}{(1-At)(1-A Y_*)}.
+\]
+This series has nonnegative coefficients by recursion and positive
+radius by the implicit function theorem. Thus $h$ converges in $X$,
+can be differentiated term by term for sufficiently small $t$, and
+satisfies \eqref{ode}. This is not an application of an ODE theorem
+assuming the velocity maps $X$ into itself.
+
+The same rotation estimate iterated a fixed number of times costs only
+a further polynomial in $m$, so the sum is smooth in angle. The boundary
+is strictly convex for small $t$ by $C^2$ closeness to the unit sphere.
+For example, the homogeneous function $|x|^2/R(x/|x|)^2$ has Hessian
+uniformly close to $2I$ away from zero and gradient continuous through
+zero; its unit sublevel is strictly convex. Covariance gives axial symmetry,
+and evenness gives reflection in the central plane. Also
+$\sqrt t\, |e\cdot x|<\pi/2$ on the closure for small $t>0$.
+
+By Section~4 all moments in \eqref{mom} vanish, so the standing wave gives
+exact transparency. Take $e=e_3$, $t=K^2/n^2$. This works for every
+sufficiently large $n$, and dilation by $\sqrt t/k_{\rm desired}$ changes
+the vacuum wave number to any prescribed $k_{\rm desired}>0$ at the same
+index. This proves the existence part of Theorem~\ref{range}.
+
+\paragraph{An independent first-order check.}
+Let $F(s)=4\pi(\sin s-s\cos s)/s^3$ be the transform of the ball.
+Differentiating the moment at $t=0$ gives
+\[
+ \int_{\sphere} h_1(\omega)e^{-\ii K\theta\cdot\omega}\dd S
+     =-\tfrac12 \partial_{e}^2 F(|\xi|)\big|_{\xi=K\theta}
+     =\frac{2\pi\cos K}{K^2}\big(5(e\cdot\theta)^2-1\big).
+\]
+Here $F'(K)=4\pi\cos K/K$, $F''(K)=-4F'(K)/K$.
+The sphere transform $4\pi\sin s/s$ has zero first derivative at $K$
+and second derivative $-4\pi\cos K$. As $h_1$ is an even axial quadratic,
+these two sphere multipliers give
+\begin{equation}\label{deform}
+        h_1(\omega)=\frac{5(e\cdot\omega)^2-1}{2K^2}.
+\end{equation}
+In particular the family is non-spherical for small positive $t$.
